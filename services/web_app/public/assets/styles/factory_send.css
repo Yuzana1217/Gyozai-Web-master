@@ -1,0 +1,115 @@
+.page-section .section-title {
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: normal;
+}
+
+.form-element {
+    font-size: 16px;
+    line-height: 40px;
+    border: 0;
+    outline: none;
+    box-shadow: none;
+    width: 100%;
+    height: 40px;
+}
+
+select.form-element {
+    padding-left: 20px;
+    padding-right: 10px;
+    background-color: #ffffff;
+    border-radius: 5px;
+}
+
+input.form-element {
+    padding: 0 20px;
+    background-color: #ffffff;
+    border-radius: 5px;
+}
+
+label.form-element {
+    margin-bottom: 0;
+    line-height: 40px;
+    display: block;
+}
+
+.factory-history-link,
+.factory-history-link:hover {
+    font-size: 20px;
+    line-height: 40px;
+    text-decoration: none;
+    color: #29ABE2;
+    display: block;
+}
+
+.form-submit-button {
+    display: block;
+    width: 100%;
+    color: #ffffff;
+    background-color: #1FB495;
+    border-radius: 25px;
+    border: 0;
+    box-shadow: none;
+    outline: none;
+}
+
+.form-submit-button:focus,
+.form-submit-button:active {
+    outline: none;
+}
+
+.factory-send-table,
+.factory-stock-table {
+    font-size: 18px !important;
+    line-height: 25px !important;
+    width: 100% !important;
+}
+
+.gz-widget {
+    background-color: #ffffff;
+    line-height: 40px;
+    font-size: 16px;
+    padding-left: 20px;
+    padding-right: 80px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.gz-widget span {
+    margin-left: 40px;
+}
+
+.checkbox--send-all input {
+    margin-right: 15px;
+}
+
+.form-submit-button.in-active {
+    background-color: #c1c1c1 !important;
+    cursor: not-allowed;
+}
+
+.factory-send-table .cancel-order-button {
+    font-size: 16px;
+    line-height: 20px;
+    background-color: #FF4306;
+    color: #ffffff;
+    padding: 5px 20px;
+    text-decoration: none;
+    outline: none;
+    display: inline-block;
+    border: none;
+}
+
+.cancel__button {
+    background-color: #FF4306 !important;
+}
+
+.factory-sticky-header {
+    padding: 0 1.5rem 1.5rem;
+}
+
+.factory-content {
+    height: calc(100vh - 520px);
+    overflow-y: auto;
+    padding: 1.5rem;
+}

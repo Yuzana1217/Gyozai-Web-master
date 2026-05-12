@@ -1,0 +1,11 @@
+.sticky-header + .main-content {
+    margin-top: 167px;
+    padding-right: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.main-discard-history {
+    height: calc(100vh - 45px - 167px - 80px);
+    overflow: auto;
+    overflow-x: hidden;
+}

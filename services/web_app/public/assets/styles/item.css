@@ -1,0 +1,125 @@
+
+.sticky-header + .main-content {
+    padding-right: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.alert-success {
+    text-align: center;
+}
+
+.alert-danger {
+    width: fit-content;
+}
+
+.content__area {
+    font-size: 20px;
+}
+
+.addition__container {
+    display: flex;
+    margin-bottom: 48px;
+}
+.addition__container ul {
+    margin-right: 40px;
+    list-style: none;
+
+}
+.addition__container ul:first-child {
+    padding-left: 0;
+}
+.addition__container ul li:first-child {
+    margin-bottom: 1rem;
+}
+
+.input__primary {
+    height: 40px;
+    padding: 5px 30px;
+    font-size: 20px;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    border: 0;
+    width: 220px;
+}
+
+.input__container {
+    position: relative;
+    display: flex;
+}
+
+.input__unit {
+    padding-left: 15px;
+    align-self: center;
+}
+
+.input__quantity {
+    height: 40px;
+    line-height: 40px;
+    font-size: 20px;
+    padding: 0 30px;
+    width: 110px;
+    background-color: #FFFFFF;
+    border-radius: 5px;
+    border: 0;
+}
+
+.item_input__error{
+    border:1px solid red !important;
+}
+input[type='number'] {
+    -moz-appearance: textfield;
+}
+
+input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    cursor:pointer;
+    width:8px;
+    color: #ff4306;
+    text-align:center;
+    position:relative;
+}
+
+input[type=number]:hover::-webkit-inner-spin-button {
+    background: url('../images/spin-button.png') no-repeat 50% 50%;
+    margin-right: -25px;
+    height: 40px;
+    padding: 4px;
+    position: relative;
+    right: 4px;
+    border-radius: 28px;
+}
+
+.addition__detail-table td {
+    padding: 15px;
+}
+.addition__detail-table thead tr td {
+    padding-top: 0;
+}
+.addition__detail-table tr td:first-child {
+    padding-left: 0;
+}
+/* .addition__detail-table tbody tr td:first-child {
+    padding-left: 30px;
+} */
+.addition__detail-table tr td:last-child {
+    padding-left: 100px;
+}
+
+.truncate {
+    max-width: 400px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#item-bases-table tr th:last-child {
+    width: 40% !important;
+}
+
+.item-table-body {
+    background: none !important;
+}
+
+.edit_item_number {
+    background: #F1F1F1;
+}

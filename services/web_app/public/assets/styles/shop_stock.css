@@ -1,0 +1,151 @@
+
+.selection__wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0;
+}
+
+.select__box {
+    width: 260px;
+    background-color: #FFFFFF;
+    height: 40px;
+    line-height: 40px;
+    padding: 0 25px;
+    border: 0;
+    border-radius: 5px;
+}
+
+.factory__stock {
+    display: grid;
+    grid-template-columns: repeat(5,150px);
+    grid-gap: 30px;
+}
+
+.stock_summary {
+    display: flex;
+    margin-top: 100px;
+}
+
+.stock_summary > div {
+    background: #FFFFFF;
+    margin-right: 20px;
+    padding: 10px 20px;
+    width: 260px;
+    border-radius: 5px;
+}
+
+.total-safety-stock,
+.quantity-block {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.btn__store_table {
+    text-align: right;
+}
+
+.expired_date {
+    color: #ff4306;
+}
+
+.discard__filter {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.discard__filter input {
+    text-align: center;
+}
+
+.show__current__date{
+    margin-right: 30px;
+    letter-spacing: 0;
+    align-self: center;
+    font-size: 1.6rem;
+}
+
+.show__current__date_input{
+    display: none
+}
+
+.btn__date {
+    height: 35px;
+    line-height: 40px;
+    background-color: #FFFFFF;
+    padding: 0 20px;
+    border: none;
+    border-radius: 4px;
+}
+.btn__date i {
+    color: darkgrey;
+}
+
+.hidden_table {
+    display: none;
+}
+
+.checkbox__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.checkbox__wrapper > div:first-child {
+    width: 100%;
+}
+
+.checkbox__item {
+    display: block;
+    position: relative;
+    padding-left: 35px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    padding-right: 30px;
+    width: 12%;
+}
+
+.checkbox__item input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.check_mark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 20px;
+    width: 20px;
+    background-color: #FFFFFF;
+}
+
+.check_mark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.checkbox__item input:checked ~ .check_mark:after {
+    display: block;
+}
+
+.checkbox__item .check_mark:after {
+    left: 7px;
+    top: 3px;
+    width: 7px;
+    height: 11px;
+    border: solid #6ace92;
+    border-width: 0 3px 3px 0;
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    transform: rotate(45deg);
+}
+
+.btn_discard {
+    border: none;
+}

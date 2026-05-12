@@ -1,0 +1,39 @@
+.sticky-header + .main-content {
+    margin-top: 279px;
+    padding-right: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.main-history-content {
+    height: calc(100vh - 45px - 279px - 80px);
+    overflow: auto;
+}
+
+.table-vat-discard-achievement-history tbody tr > td:not(.dataTables_empty):last-child{
+    text-align: right;
+}
+
+.btn__edit {
+    border: 0;
+    box-shadow: none;
+}
+
+#vat_discard_quantity_input {
+    font-size: 16px;
+    line-height: 40px;
+    height: 40px;
+    border: 0;
+    background-color: #F1F1F1;
+    overflow: auto;
+    padding: 0 5px 0 20px;
+    display: block;
+    width: 100%;
+    outline: none;
+    box-shadow: none;
+    border-radius: 5px;
+}
+
+#editVatDiscardModal .modal-body {
+    padding-left: 30px;
+    padding-right: 30px;
+}

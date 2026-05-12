@@ -1,0 +1,2 @@
+アカウントID：{{ $loginId }}
+パスワード：{{ $password }}

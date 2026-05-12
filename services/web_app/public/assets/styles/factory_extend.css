@@ -1,0 +1,19 @@
+.factory__extend_table {
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.factory__extend_table td {
+    border: 5px solid #F1F1F1;
+}
+
+.factory__extend_table textarea {
+    width: 100%;
+    max-width: 100%;
+    height: 90px;
+    min-height: 90px;
+    line-height: 1.4;
+    font-size: 15px;
+    border: 0;
+    background-color: #F1F1F1;
+}

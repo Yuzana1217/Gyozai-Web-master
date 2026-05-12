@@ -1,0 +1,9 @@
+steps:
+  - name: 'ngocquyhoang/google-cloud-build:laravel'
+    args: ['deploy']
+    env:
+      - 'BUILD_USER=$_USER'
+      - 'BUILD_HOST=$_HOST'
+      - 'BUILD_KEY=$_KEY'
+      - 'BUILD_PATH=$_PATH'
+      - 'BUILD_OWNER=$_OWNER'

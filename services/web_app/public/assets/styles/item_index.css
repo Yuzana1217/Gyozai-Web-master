@@ -1,0 +1,5 @@
+.sticky-header + .main-content {
+    margin-top: 177px;
+    height: calc(100vh - 45px - 177px);
+    overflow: auto;
+}

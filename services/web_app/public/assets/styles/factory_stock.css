@@ -1,0 +1,74 @@
+.page-section .section-title {
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: normal;
+}
+
+.factory-order-table,
+.factory-stock-table {
+    font-size: 16px !important;
+    line-height: 25px !important;
+    width: 100% !important;
+}
+
+.factory-order-table .cancel-order-button {
+    font-size: 16px;
+    line-height: 20px;
+    background-color: #FF4306;
+    color: #ffffff;
+    padding: 5px 20px;
+    text-decoration: none;
+    outline: none;
+    display: inline-block;
+    border: none;
+}
+
+.datepicker-container {
+    font-size: 16px;
+    line-height: 33px;
+    width: 235px;
+}
+
+.datepicker-panel > ul > li {
+    height: 33px;
+    width: 33px;
+}
+
+.form-submit-button.in-active {
+    background-color: #c1c1c1 !important;
+    cursor: not-allowed;
+}
+
+.factory-order-table tbody {
+    min-height: 45px;
+}
+
+.gz-widget {
+    background-color: #ffffff;
+    line-height: 40px;
+    font-size: 16px;
+    padding-left: 20px;
+    padding-right: 80px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.gz-widget span {
+    margin-left: 40px;
+}
+
+.simulation__link,
+.simulation__link:hover,
+.simulation__link:focus,
+.simulation__link:active {
+    font-size: 20px;
+    line-height: 30px;
+    text-decoration: none;
+    color: #29ABE2;
+    outline: none;
+    box-shadow: none;
+}
+
+.cancel__button {
+    background-color: #FF4306 !important;
+}

@@ -1,0 +1,16 @@
+.sticky-header + .main-content {
+    margin-top: 177px;
+    padding-right: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.main-discard-content {
+    height: calc(100vh - 45px - 177px - 80px);
+    overflow: auto;
+}
+
+.selection__wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0;
+}

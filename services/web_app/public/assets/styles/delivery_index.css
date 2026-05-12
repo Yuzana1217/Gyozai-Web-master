@@ -1,0 +1,11 @@
+.sticky-header + .main-content {
+    margin-top: 223px;
+    padding-right: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.main-delivery-content {
+    height: calc(100vh - 45px - 223px - 80px);
+    overflow-y: auto;
+    overflow-x: hidden;
+}
